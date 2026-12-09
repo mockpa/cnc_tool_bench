@@ -1,2 +1,3 @@
 {
+  "3mmEndmill": {"number": 1, "kind": "flat", "diameter": 3.0, "flute_length": 11.0, "center_cutting": false, "gauge_length": 45.0}
 }
