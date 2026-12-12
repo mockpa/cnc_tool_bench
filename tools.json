@@ -1,4 +1,19 @@
 {
   "3mmEndmill": {"number": 1, "kind": "flat", "diameter": 3.0, "flute_length": 11.0, "center_cutting": false, "gauge_length": 45.0},
-  "v90-6.35": {"number": 2, "kind": "vbit", "diameter": 6.35, "v_angle": 90.0, "flute_length": 3.2, "center_cutting": true, "gauge_length": 35.0}
+  "v90-6.35": {"number": 2, "kind": "vbit", "diameter": 6.35, "v_angle": 90.0, "flute_length": 3.2, "center_cutting": true, "gauge_length": 35.0},
+  "em4": {"number": 3, "kind": "flat", "diameter": 4.0, "flute_length": 22.0, "center_cutting": false, "gauge_length": 35.0},
+  "em6": {"number": 4, "kind": "flat", "diameter": 6.0, "flute_length": 22.0, "center_cutting": false, "gauge_length": 35.0},
+  "em8": {"number": 5, "kind": "flat", "diameter": 8.0, "flute_length": 20.0, "center_cutting": false, "gauge_length": 45.0},
+  "em12": {"number": 6, "kind": "flat", "diameter": 12.0, "flute_length": 30.0, "center_cutting": false, "gauge_length": 60.0},
+  "em3-long": {"number": 7, "kind": "flat", "diameter": 3.0, "flute_length": 8.0, "center_cutting": false, "gauge_length": 60.0},
+  "ball1": {"number": 8, "kind": "ball", "diameter": 1.0, "flute_length": 2.0, "center_cutting": true, "gauge_length": 35.0},
+  "ball3": {"number": 9, "kind": "ball", "diameter": 3.0, "flute_length": 8.0, "center_cutting": true, "gauge_length": 35.0},
+  "ball6": {"number": 10, "kind": "ball", "diameter": 6.0, "flute_length": 12.0, "center_cutting": true, "gauge_length": 35.0},
+  "v90-3.175": {"number": 11, "kind": "vbit", "diameter": 3.175, "v_angle": 90.0, "flute_length": 1.6, "center_cutting": true, "gauge_length": 25.0},
+  "v60-6.35": {"number": 12, "kind": "vbit", "diameter": 6.35, "v_angle": 60.0, "flute_length": 5.5, "center_cutting": true, "gauge_length": 35.0},
+  "v30-6.35": {"number": 13, "kind": "vbit", "diameter": 6.35, "v_angle": 30.0, "flute_length": 11.8, "center_cutting": true, "gauge_length": 35.0},
+  "v20-6.35": {"number": 14, "kind": "vbit", "diameter": 6.35, "v_angle": 20.0, "flute_length": 18.0, "center_cutting": true, "gauge_length": 35.0},
+  "v15-6.35": {"number": 15, "kind": "vbit", "diameter": 6.35, "v_angle": 15.0, "flute_length": 24.1, "center_cutting": true, "gauge_length": 35.0},
+  "v120-8": {"number": 16, "kind": "vbit", "diameter": 8.0, "v_angle": 120.0, "flute_length": 2.3, "center_cutting": false, "gauge_length": 45.0},
+  "surf63.5": {"number": 17, "kind": "flat", "diameter": 63.5, "flute_length": 6.0, "center_cutting": false, "gauge_length": 45.0}
 }
