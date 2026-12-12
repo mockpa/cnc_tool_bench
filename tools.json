@@ -1,3 +1,4 @@
 {
-  "3mmEndmill": {"number": 1, "kind": "flat", "diameter": 3.0, "flute_length": 11.0, "center_cutting": false, "gauge_length": 45.0}
+  "3mmEndmill": {"number": 1, "kind": "flat", "diameter": 3.0, "flute_length": 11.0, "center_cutting": false, "gauge_length": 45.0},
+  "v90-6.35": {"number": 2, "kind": "vbit", "diameter": 6.35, "v_angle": 90.0, "flute_length": 3.2, "center_cutting": true, "gauge_length": 35.0}
 }
