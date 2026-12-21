@@ -10,7 +10,7 @@ Optional cutter keys: `flutes`, `helix` (`up`, `down`, `compression` + `upcut_le
 
 Descriptive keys (people and the screens only, never the cutter model): `label` (the maker's text on
 the box), `purpose` (what it is for), `materials` (list: `hardwood`, `softwood`, `plywood`, `mdf`,
-`aluminium`, `steel`, `plastic`), `coating` (colour of the cutting part in the tool picture: `silver`,
+`aluminium`, `steel`, `plastic`, `foam`), `coating` (colour of the cutting part in the tool picture: `silver`,
 `gold`, `bronze`, `black`, `blue`, `rainbow`, or a coating name such as `TiN`, `DLC`), `shank_diameter`,
 `image`, `notes`. camcore needs mockpa/cam with `tools.INFO_KEYS` to read them.
 
