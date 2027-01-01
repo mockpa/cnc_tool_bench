@@ -5,7 +5,8 @@ Every tool of the PrintNC, shared by camcore (CAM) and the LinuxCNC machine.
 `tools.json`: every tool, by name, one per line: `number` (its LinuxCNC tool number, permanent and
 unique; M6 asks for the tool by it), `diameter`, `kind` (`flat`, `ball`, `bull` + `corner_radius`,
 `vbit` + `v_angle`), `flute_length`, `center_cutting`, `gauge_length` (spindle nose to tip, an
-estimate for the collision check) and `cutting` (feeds and speeds per material).
+estimate for the collision check) and `cutting` (feeds and speeds per material; a row's `chipload` is the feed per tooth its `feed`
+was worked out from, kept for reference: an explicit `feed` always wins in camcore and PathCraft).
 Optional cutter keys: `flutes`, `helix` (`up`, `down`, `compression` + `upcut_length`, `straight`).
 
 Descriptive keys (people and the screens only, never the cutter model): `label` (the maker's text on
